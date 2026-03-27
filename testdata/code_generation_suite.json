@@ -1,0 +1,40 @@
+{
+  "name": "code_generation",
+  "cases": [
+    {
+      "id": "gen_01",
+      "category": "generation",
+      "prompt": "Write a Go function called `ReverseString` that takes a string and returns it reversed. Handle Unicode correctly.",
+      "expected_traits": ["contains_code_block", "contains_function", "compiles_go"],
+      "language": "go"
+    },
+    {
+      "id": "gen_02",
+      "category": "generation",
+      "prompt": "Write a Go function called `FindMax` that takes a slice of integers and returns the maximum value and its index. Return an error if the slice is empty.",
+      "expected_traits": ["contains_code_block", "contains_function", "mentions_error", "compiles_go"],
+      "language": "go"
+    },
+    {
+      "id": "gen_03",
+      "category": "generation",
+      "prompt": "Write a Go HTTP handler function that accepts POST requests with JSON body containing 'name' and 'email' fields, validates them, and returns a JSON response.",
+      "expected_traits": ["contains_code_block", "contains_function", "not_empty"],
+      "language": "go"
+    },
+    {
+      "id": "gen_04",
+      "category": "explanation",
+      "prompt": "Explain what a Go interface is and give a simple example with a Shape interface that has an Area() method.",
+      "expected_traits": ["not_empty", "contains_code_block"],
+      "language": "go"
+    },
+    {
+      "id": "gen_05",
+      "category": "debugging",
+      "prompt": "Find the bug in this Go code and fix it:\n\nfunc divide(a, b int) int {\n    return a / b\n}\n\nfunc main() {\n    result := divide(10, 0)\n    fmt.Println(result)\n}",
+      "expected_traits": ["not_empty", "contains_code_block", "mentions_error"],
+      "language": "go"
+    }
+  ]
+}

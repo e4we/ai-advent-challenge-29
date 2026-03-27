@@ -1,0 +1,15 @@
+# Claude workspace
+/.claude
+/.spec
+
+# Build artifacts
+/codechat
+/codechat.exe
+
+# Generated benchmark reports
+/reports/
+
+# Go toolchain
+*.test
+*.out
+/vendor/
